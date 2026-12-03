@@ -18,10 +18,11 @@
 - [Fonctionnalités](#-fonctionnalités)
 - [Installation](#-installation)
 - [Prise en main](#-prise-en-main)
-- [Commandes](#-commandes)
+- [Commandes et configuration](#-commandes-et-configuration)
 - [Fonctionnement technique](#-fonctionnement-technique)
-- [Compiler le mod](#%EF%B8%8F-compiler-le-mod)
-- [Mods de la suite « La Papeterie »](#-mods-de-la-suite--la-papeterie-)
+- [Compiler depuis les sources](#-compiler-depuis-les-sources)
+- [La suite La Papeterie](#-la-suite-la-papeterie)
+- [Crédits et licence](#-crédits-et-licence)
 
 ## ✨ Fonctionnalités
 
@@ -58,11 +59,13 @@
 
 > Quand un mod entier est désactivé, ses recettes apparaissent en gris et ne peuvent pas être cochées une par une : il faut d'abord réactiver le mod.
 
-## 💬 Commandes
+## 💬 Commandes et configuration
 
 | Commande | Permission | Effet |
 |---|---|---|
 | `/nocraft` | 2 (admin) | Ouvre l'écran de gestion des recettes. |
+
+Aucun fichier de configuration : les recettes se désactivent et se réactivent directement dans l'écran `/nocraft`, sans redémarrage.
 
 ## 🔧 Fonctionnement technique
 
@@ -71,7 +74,7 @@
 - Seules les recettes de type **craft** (établi / inventaire) sont concernées : fours, tailleur de pierre, forge, etc. ne sont pas touchés.
 - Un « mod » correspond à l'espace de noms de l'identifiant de recette (`create:…`, `minecraft:…`). Les recettes ajoutées par un datapack ou KubeJS apparaissent donc sous leur propre espace de noms.
 
-## 🛠️ Compiler le mod
+## 🛠️ Compiler depuis les sources
 
 Prérequis : un JDK 17 ou plus récent (Gradle télécharge automatiquement un JDK 17 si besoin).
 
@@ -80,7 +83,7 @@ Prérequis : un JDK 17 ou plus récent (Gradle télécharge automatiquement un J
 ./gradlew runClient   # lancer un client de test
 ```
 
-## 🧩 Mods de la suite « La Papeterie »
+## 🧩 La suite La Papeterie
 
 La Papeterie est une suite de mods développée par **Bready**, en collaboration avec **Yahiito**. Les projets restent indépendants : leurs dépendances sont indiquées dans chaque dépôt.
 
@@ -102,6 +105,8 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 | [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
 | [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
-## 📄 Licence
+## 📄 Crédits et licence
+
+Mod développé par **Yahiito** pour la suite La Papeterie.
 
 © Yahiito — Tous droits réservés.
